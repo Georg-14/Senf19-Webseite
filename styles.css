@@ -219,3 +219,64 @@ footer a {
     margin-bottom: 30px;      /* Abstand nach unten zur Bestell-Box */
     box-shadow: 0 2px 8px rgba(0,0,0,0.15); /* Subtiler Schatten */
 }
+
+/* Buttons für Unterseiten */
+
+.seiten-button {
+    display: inline-block;
+    padding: 10px 22px;
+    margin: 4px 10px 4px 0;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.45);
+    color: #2b2b2b;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.seiten-button:hover {
+    background: rgba(255, 255, 255, 0.72);
+    transform: translateY(-2px);
+}
+
+.seiten-button:active {
+    transform: translateY(0);
+}
+
+.seiten-button:link,
+.seiten-button:visited {
+    color: #2b2b2b;
+}
+
+/* Aktive Seite: etwas dunkler und mit Akzentstrich */
+.seiten-button.aktiv,
+.seiten-button.aktiv:link,
+.seiten-button.aktiv:visited {
+    background: rgba(0, 0, 0, 0.08);
+    color: #2b2b2b;
+    /*border-bottom: 3px solid #d99b73;*/
+    cursor: default;
+}
+
+.seiten-button.aktiv:hover {
+    transform: none;
+    background: rgba(0, 0, 0, 0.08);
+}
+
+
+/*Style für Impressum*/
+.impressum-link,
+.impressum-link:link,
+.impressum-link:visited {
+    color: #2b2b2b;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    font-weight: 500;
+}
+
+.impressum-link:hover {
+    color: #000000;
+    text-decoration-thickness: 2px;
+}
